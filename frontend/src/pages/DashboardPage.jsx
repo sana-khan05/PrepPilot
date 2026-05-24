@@ -202,21 +202,6 @@ export default function DashboardPage() {
           </div>
         </div>
 
-        {/* Phase 2 teaser */}
-        <div className="mt-6 card p-5 border-emerald-200 bg-gradient-to-r from-emerald-50 to-teal-50">
-          <div className="flex items-center gap-4">
-            <div className="w-10 h-10 rounded-xl bg-emerald-100 flex items-center justify-center flex-shrink-0">
-              <Sparkles className="w-5 h-5 text-emerald-600" />
-            </div>
-            <div className="flex-1">
-              <p className="text-sm font-bold text-emerald-700">AI Resume Analysis — Coming in Phase 2</p>
-              <p className="text-xs text-emerald-600/70 mt-0.5">
-                ATS scoring, skill gap analysis, bias detection & AI-powered bullet point rewriting
-              </p>
-            </div>
-            <span className="badge-green badge">Next Up</span>
-          </div>
-        </div>
 
       </div>
     </AppLayout>

@@ -220,7 +220,7 @@ export default function ResumesPage() {
         <div className="mb-8">
           <h1 className="page-title">My Resumes</h1>
           <p className="text-gray-500 text-sm mt-1">
-            Upload and manage your resumes. AI analysis coming in Phase 2.
+            Upload and analyse your resumes to get ATS scores.
           </p>
         </div>
 

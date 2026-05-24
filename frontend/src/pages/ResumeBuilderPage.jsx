@@ -276,7 +276,7 @@ export default function ResumeBuilderPage() {
     <AppLayout>
       <div className="page-container animate-fade-in">
         <div className="mb-8">
-          <h1 className="page-title">🏗️ AI Resume Builder</h1>
+          <h1 className="page-title"> AI Resume Builder</h1>
           <p className="text-slate-500 text-sm mt-1">
             Fill in your details — AI will generate a professional, ATS-optimized resume!
           </p>

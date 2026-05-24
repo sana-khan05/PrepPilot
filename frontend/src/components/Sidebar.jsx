@@ -7,16 +7,13 @@ import {
 
 
 const candidateLinks = [
-  { to: '/dashboard', icon: LayoutDashboard, label: 'Dashboard' },
-  { to: '/resumes',   icon: FileText,         label: 'My Resumes' },
-  { to: '/interview', icon: Mic,              label: 'Practice Interview', badge: 'AI' },
-  { to: '/analytics', icon: BarChart3,        label: 'Analytics' },
-
-  // ✅ Added new links
-  { to: '/builder',   icon: FileText,         label: 'Resume Builder', badge: 'AI' },
-  { to: '/learning',  icon: BookOpen,         label: 'Learning Plan',  badge: 'AI' },
-
-  { to: '/profile',   icon: User,             label: 'Profile' },
+  { to: '/dashboard',  icon: LayoutDashboard, label: 'Dashboard' },
+  { to: '/profile',    icon: User,            label: 'My Profile' },
+  { to: '/resumes',    icon: FileText,         label: 'My Resumes' },
+  { to: '/builder',    icon: FileText,         label: 'Resume Builder', badge: 'AI' },
+  { to: '/interview',  icon: Mic,              label: 'Practice Interview', badge: 'AI' },
+  { to: '/learning',   icon: BookOpen,         label: 'Learning Plan', badge: 'AI' },
+  { to: '/analytics',  icon: BarChart3,        label: 'Analytics' },
 ];
 
 const recruiterLinks = [

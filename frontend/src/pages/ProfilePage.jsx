@@ -17,6 +17,12 @@ export default function ProfilePage() {
     githubUrl: user?.githubUrl || '',
     targetRole: user?.targetRole || '',
     experienceLevel: user?.experienceLevel || '',
+    skills: user?.skills || '',
+    college: user?.college || '',
+    graduationYear: user?.graduationYear || '',
+    cgpa: user?.cgpa || '',
+    workMode: user?.workMode || '',
+    expectedSalary: user?.expectedSalary || '',
   });
   const [pwForm, setPwForm] = useState({ currentPassword: '', newPassword: '' });
   const [saving, setSaving] = useState(false);
@@ -65,7 +71,7 @@ export default function ProfilePage() {
             {user?.firstName?.[0]?.toUpperCase()}{user?.lastName?.[0]?.toUpperCase()}
           </div>
           <div>
-            <h2 className="text-xl font-bold text-gray-50">{user?.firstName} {user?.lastName}</h2>
+            <h2 className="text-xl font-bold text-green-500">{user?.firstName} {user?.lastName}</h2>
             <p className="text-gray-500 text-sm">{user?.email}</p>
             <span className="badge-green badge mt-1.5 capitalize">{user?.role}</span>
           </div>
@@ -75,7 +81,7 @@ export default function ProfilePage() {
         <form onSubmit={handleSave} className="card p-6 mb-6 space-y-5">
           <div className="flex items-center gap-2 mb-2">
             <User className="w-4 h-4 text-green-400" />
-            <h3 className="font-semibold text-gray-100">Personal Information</h3>
+            <h3 className="font-bold text-green-500">Personal Information</h3>
           </div>
 
           <div className="grid grid-cols-2 gap-4">
@@ -92,11 +98,11 @@ export default function ProfilePage() {
           <div className="grid grid-cols-2 gap-4">
             <div>
               <label className="label">Phone</label>
-              <input name="phone" value={form.phone} onChange={handleChange} placeholder="+91 9999999999" className="input" />
+              <input name="phone" value={form.phone} onChange={handleChange} placeholder="+91 xxxxxxxxxx" className="input" />
             </div>
             <div>
               <label className="label">Location</label>
-              <input name="location" value={form.location} onChange={handleChange} placeholder="Bangalore, India" className="input" />
+              <input name="location" value={form.location} onChange={handleChange} placeholder="your location" className="input" />
             </div>
           </div>
 
@@ -113,7 +119,7 @@ export default function ProfilePage() {
 
           <div className="flex items-center gap-2 mb-2">
             <Briefcase className="w-4 h-4 text-green-400" />
-            <h3 className="font-semibold text-gray-100">Career Info</h3>
+            <h3 className="font-bold text-green-500">Career Information</h3>
           </div>
 
           <div className="grid grid-cols-2 gap-4">
@@ -141,11 +147,47 @@ export default function ProfilePage() {
             </div>
           </div>
 
+          <div className="grid grid-cols-2 gap-4">
+
+</div>
+<div>
+  <label className="label">Skills (comma separated)</label>
+  <input name="skills" value={form.skills || ''} onChange={handleChange}
+    placeholder="Python, React, SQL, Machine Learning..." className="input" />
+</div>
+<div>
+  <label className="label">College/University</label>
+  <input name="college" value={form.college || ''} onChange={handleChange}
+    placeholder="Galgotias University" className="input" />
+</div>
+<div>
+  <label className="label">Graduation Year</label>
+  <input name="graduationYear" value={form.graduationYear || ''} onChange={handleChange}
+    placeholder="2027" className="input" />
+</div>
+<div>
+  <label className="label">Current CGPA</label>
+  <input name="cgpa" value={form.cgpa || ''} onChange={handleChange}
+    placeholder="8.5" className="input" />
+</div>
+<div>
+  <label className="label">Preferred Work Mode</label>
+  <select name="workMode" value={form.workMode || ''} onChange={handleChange} className="input">
+    <option value="">Select preference</option>
+    <option value="remote">Remote</option>
+    <option value="hybrid">Hybrid</option>
+    <option value="onsite">On-site</option>
+  </select>
+</div>
+<div>
+</div>
+          
+
           <div className="divider" />
 
           <div className="flex items-center gap-2 mb-2">
             <LinkIcon className="w-4 h-4 text-green-400" />
-            <h3 className="font-semibold text-gray-100">Social Links</h3>
+           <h3 className="font-bold text-green-500">Social Links</h3>
           </div>
 
           <div>
@@ -164,7 +206,7 @@ export default function ProfilePage() {
 
         {/* Change password */}
         <form onSubmit={handlePasswordChange} className="card p-6 space-y-4">
-          <h3 className="font-semibold text-gray-100">🔒 Change Password</h3>
+          <h3 className="font-bold text-green-500">🔒 Change Password</h3>
           <div>
             <label className="label">Current Password</label>
             <input type="password" value={pwForm.currentPassword}
